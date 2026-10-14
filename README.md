@@ -5,7 +5,7 @@ Colour palette with `wpgtk`
 ## Usage  
 
 ```bash
-# Manually add alias check in .bashrc to preserve sys configs  
-ln -s ~/.bash_aliases /path/to/dotfiles/.bash_aliases
+ln -s dotfiles/.bash_aliases ~/.bash_aliases
+cat "source ~/.bash_aliases" >> .bashrc
 source ~/.bashrc
 ```

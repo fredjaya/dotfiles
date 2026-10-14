@@ -37,7 +37,3 @@ alias r='ranger'
 alias v='vim'
 alias sbr='source ~/.bashrc'
 alias vbr='vim ~/.bashrc'
-
-# Other dev
-alias bs='black .; isort .'
-alias nfrun='nextflow run'
